@@ -47,3 +47,31 @@
 .dark .ql-editor.ql-blank::before {
   color: rgb(148 163 184);
 }
+
+.ql-toolbar .ql-formats:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 14px;
+}
+
+.ql-toolbar .ql-undo,
+.ql-toolbar .ql-redo {
+  width: 30px;
+  height: 28px;
+  font-size: 0;
+}
+
+.ql-toolbar .ql-undo::before,
+.ql-toolbar .ql-redo::before {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.ql-toolbar .ql-undo::before {
+  content: "↶";
+}
+
+.ql-toolbar .ql-redo::before {
+  content: "↷";
+}

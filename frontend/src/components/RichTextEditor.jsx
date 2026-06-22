@@ -15,7 +15,7 @@ function redoChange() {
 const modules = {
   toolbar: {
     container: [
-      ['undo', 'redo'],
+      ['undo' , 'redo'],
       [{ header: [1, 2, 3, false] }],
       ['bold', 'italic', 'underline'],
       [{ list: 'ordered' }, { list: 'bullet' }],
@@ -23,7 +23,7 @@ const modules = {
       ['link', 'image', 'code-block'],
       ['clean']
     ],
-    handlers: { undo: undoChange, redo: redoChange }
+    handlers: { undo: undoChange , redo: redoChange }
   },
   history: { delay: 500, maxStack: 100, userOnly: true }
 };
