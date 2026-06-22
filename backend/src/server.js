@@ -11,11 +11,3 @@ connectDB().then(() => {
     console.log(`Smart Notes API running on port ${PORT}`);
   });
 });
-const cors = require("cors");
-
-app.use(
-  cors({
-    origin: process.env.FRONTEND_URL,
-    credentials: true,
-  })
-);
