@@ -1,4 +1,4 @@
-﻿import { ArrowRight, CheckCircle2, Heart, Lock, Moon, NotebookPen, Pin, Search, Sparkles, Tags, Zap } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Heart, Lock, Moon, NotebookPen, Pin, Search, Sparkles, Tags, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext.jsx';
 
@@ -25,26 +25,28 @@ export default function Landing() {
     <main className="min-h-screen bg-white text-slate-950 dark:bg-slate-950 dark:text-white">
       <section className="relative min-h-[92vh] overflow-hidden bg-[url('https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1800&q=85')] bg-cover bg-center">
         <div className="absolute inset-0 bg-slate-950/70" />
-        <nav className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-4 py-5 sm:px-6 lg:px-8">
-          <Link className="flex items-center gap-3" to="/">
-            <span className="flex h-10 w-10 items-center justify-center rounded-md bg-teal-500 text-sm font-bold text-white">SN</span>
-            <span className="font-semibold text-white">Smart Notes</span>
-          </Link>
-          <div className="hidden items-center gap-8 text-sm font-medium text-slate-200 md:flex">
-            <a className="hover:text-white" href="#features">Features</a>
-            <a className="hover:text-white" href="#workspace">Workspace</a>
-            <a className="hover:text-white" href="#security">Security</a>
-          </div>
-          <div className="flex items-center gap-3">
-            <Link className="hidden rounded-md px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/10 sm:inline-flex" to="/login">Login</Link>
-            <Link className="inline-flex items-center gap-2 rounded-md bg-teal-500 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-400" to={primaryTarget}>
-              {isAuthenticated ? 'Dashboard' : 'Get Started'}
-              <ArrowRight className="h-4 w-4" />
+        <nav className="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
+          <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+            <Link className="flex items-center gap-3" to="/">
+              <span className="flex h-10 w-10 items-center justify-center rounded-md bg-teal-500 text-sm font-bold text-white">SN</span>
+              <span className="font-semibold text-white">Smart Notes</span>
             </Link>
+            <div className="hidden items-center gap-8 text-sm font-medium text-slate-200 md:flex">
+              <a className="hover:text-white" href="#features">Features</a>
+              <a className="hover:text-white" href="#workspace">Workspace</a>
+              <a className="hover:text-white" href="#security">Security</a>
+            </div>
+            <div className="flex items-center gap-3">
+              <Link className="hidden rounded-md px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/10 sm:inline-flex" to="/login">Login</Link>
+              <Link className="inline-flex items-center gap-2 rounded-md bg-teal-500 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-400" to={primaryTarget}>
+                {isAuthenticated ? 'Dashboard' : 'Get Started'}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </nav>
 
-        <div className="relative z-10 mx-auto flex min-h-[calc(92vh-80px)] max-w-7xl items-center px-4 pb-16 pt-8 sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto flex min-h-[92vh] max-w-7xl items-center px-4 pb-16 pt-28 sm:px-6 lg:px-8">
           <div className="max-w-3xl text-white">
             <div className="mb-5 inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/10 px-3 py-2 text-sm font-medium backdrop-blur">
               <Sparkles className="h-4 w-4 text-teal-300" />
